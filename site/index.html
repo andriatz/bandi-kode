@@ -72,6 +72,14 @@
     background: rgba(255, 209, 102, .12); border-color: var(--new);
     color: var(--new);
   }
+  .chip.red.on {
+    background: rgba(255, 123, 114, .12); border-color: var(--warn);
+    color: var(--warn);
+  }
+  .chip.green.on {
+    background: rgba(63, 185, 80, .12); border-color: var(--ok);
+    color: var(--ok);
+  }
   main { max-width: 900px; margin: 0 auto; padding: 16px; }
   .count { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
   .card {
@@ -137,6 +145,9 @@
   <div class="chips" id="chips"></div>
   <div class="switches">
     <span class="chip gold" id="ch-new" title="Solo bandi mai visti prima dell'ultimo aggiornamento">solo NUOVI</span>
+    <span class="chip red" id="ch-scaduti" title="Scadenza gia passata">SCADUTI</span>
+    <span class="chip gold" id="ch-inscadenza" title="Scadenza entro 14 giorni">IN SCADENZA</span>
+    <span class="chip green" id="ch-incorso" title="Piu di 14 giorni alla scadenza, o senza scadenza">IN CORSO</span>
   </div>
 </header>
 
@@ -164,7 +175,7 @@ const WORKFLOW_URL =
 
 let DATA = null;
 let state = {
-  q: "", cats: new Set(), onlyNew: false, sort: "scadenza",
+  q: "", cats: new Set(), stato: new Set(), onlyNew: false, sort: "scadenza",
 };
 
 // ---- persistenza filtri ----
@@ -174,13 +185,14 @@ try {
   state.sort = saved.sort || "scadenza";
   state.onlyNew = !!saved.onlyNew;
   (saved.cats || []).forEach(c => state.cats.add(c));
+  (saved.stato || []).forEach(s => state.stato.add(s));
 } catch (e) {}
 
 function saveState() {
   try {
     localStorage.setItem("bandi-kode", JSON.stringify({
       q: state.q, sort: state.sort, onlyNew: state.onlyNew,
-      cats: [...state.cats],
+      cats: [...state.cats], stato: [...state.stato],
     }));
   } catch (e) {}
 }
@@ -213,6 +225,12 @@ function giorniAllaScadenza(iso) {
   const d = new Date(iso);
   if (isNaN(d)) return null;
   return Math.ceil((d - Date.now()) / 86400000);
+}
+function gruppoScadenza(b) {
+  const g = giorniAllaScadenza(b.scadenza);
+  if (g === null) return "incorso";
+  if (g < 0) return "scaduti";
+  return g <= 14 ? "inscadenza" : "incorso";
 }
 function catClass(c) {
   if (c === "R&S e Innovazione") return "rs";
@@ -254,6 +272,8 @@ function render() {
     bandi = bandi.filter(b => b.categorie.some(c => state.cats.has(c)));
   if (state.onlyNew)
     bandi = bandi.filter(b => b.nuovo);
+  if (state.stato.size)
+    bandi = bandi.filter(b => state.stato.has(gruppoScadenza(b)));
 
   const cmp = {
     scadenza: (a, b) => (a.scadenza || "9").localeCompare(b.scadenza || "9"),
@@ -356,6 +376,18 @@ $("btn-refresh").onclick = async () => {
 $("q").value = state.q;
 $("sort").value = state.sort;
 $("ch-new")?.classList.toggle("on", state.onlyNew);
+for (const [id, key] of [["ch-scaduti", "scaduti"],
+                         ["ch-inscadenza", "inscadenza"],
+                         ["ch-incorso", "incorso"]]) {
+  const el = $(id);
+  el.classList.toggle("on", state.stato.has(key));
+  el.onclick = () => {
+    if (state.stato.has(key)) state.stato.delete(key);
+    else state.stato.add(key);
+    el.classList.toggle("on");
+    saveState(); render();
+  };
+}
 $("q").addEventListener("input", e => {
   state.q = e.target.value.trim(); saveState(); render();
 });
