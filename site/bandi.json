@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-03T18:20:33",
+ "ts": "2026-12-03T18:28:57",
  "tot_bandi_portale": 363,
  "tot_rilevanti": 14,
- "nuovi": 14,
+ "nuovi": 0,
  "bandi": [
   {
    "id": "1102438",
@@ -18,7 +18,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1117056",
@@ -34,7 +34,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1118933",
@@ -50,7 +50,7 @@
    "categorie": [
     "Ottimizzazione & Simulazione"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1116324",
@@ -66,7 +66,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1120712",
@@ -82,7 +82,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1117561",
@@ -98,7 +98,7 @@
    "categorie": [
     "R&S e Innovazione"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1120046",
@@ -114,7 +114,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1127535",
@@ -130,7 +130,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1130879",
@@ -146,7 +146,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1115953",
@@ -162,7 +162,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1125125",
@@ -179,7 +179,7 @@
     "AI & Data Science",
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1102239",
@@ -195,7 +195,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1107698",
@@ -211,7 +211,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1122071",
@@ -227,7 +227,7 @@
    "categorie": [
     "GIS & Rilievo 3D"
    ],
-   "nuovo": true
+   "nuovo": false
   }
  ]
 }
