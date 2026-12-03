@@ -39,8 +39,10 @@
     background: var(--accent); color: #fff; border: 0; border-radius: 8px;
     padding: 9px 16px; font-size: 14px; font-weight: 600; cursor: pointer;
     white-space: nowrap; text-decoration: none; display: inline-block;
+    font-family: inherit;
   }
   .btn:active { opacity: .85; }
+  .btn:disabled { opacity: .6; cursor: wait; }
   .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 11px; }
   input[type=search] {
     flex: 1 1 180px; min-width: 150px;
@@ -121,8 +123,7 @@
       <h1>Bandi <span>Kode</span></h1>
       <div class="meta" id="meta">dato non ancora caricato</div>
     </div>
-    <a class="btn" target="_blank" rel="noopener"
-       href="https://github.com/andriatz/bandi-kode/actions/workflows/update.yml">&#8635; Aggiorna ora</a>
+    <button class="btn" id="btn-refresh">&#8635; Aggiorna</button>
   </div>
   <div class="controls">
     <input type="search" id="q" placeholder="Cerca oggetto o ente..." autocomplete="off">
@@ -318,21 +319,38 @@ function toast(msg) {
 }
 
 // ---- dati ----
-async function load(quiet) {
+const BTN_HTML = "&#8635; Aggiorna";
+
+async function load(quiet, manual) {
   try {
     const res = await fetch("bandi.json?t=" + Date.now(), {cache: "no-store"});
-    if (!res.ok) return;
+    if (!res.ok) throw new Error("http " + res.status);
     const fresh = await res.json();
     if (DATA && fresh.ts !== DATA.ts) {
       toast("Dati aggiornati: " + (fresh.nuovi ?? "?") + " bandi nuovi");
+    } else if (manual) {
+      const t = fresh.ts ? new Date(fresh.ts) : null;
+      toast("Nessun bando nuovo (ultimo giro: " +
+        (t ? t.toLocaleTimeString("it-IT", {hour: "2-digit", minute: "2-digit"})
+           : "n/d") + ")");
     }
     DATA = fresh;
     renderMeta();
     render();
   } catch (e) {
+    if (manual) toast("Impossibile aggiornare ora, riprova");
     if (!quiet) $("meta").textContent = "impossibile leggere i dati";
   }
 }
+
+$("btn-refresh").onclick = async () => {
+  const btn = $("btn-refresh");
+  btn.disabled = true;
+  btn.innerHTML = "aggiorno&hellip;";
+  await load(false, true);
+  btn.disabled = false;
+  btn.innerHTML = BTN_HTML;
+};
 
 // ---- eventi ----
 $("q").value = state.q;

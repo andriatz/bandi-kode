@@ -8,9 +8,12 @@ sottomano: web, mobile, con filtri per area Kode.
 
 ## Come si aggiorna
 
-Premi **"Aggiorna ora"** in alto a destra nella pagina: si apre il workflow
-GitHub gia autenticato, clicca **"Run workflow"** e dopo circa un minuto la
-pagina si ricarica da sola.
+Da soli: un workflow GitHub gira ogni due ore, rigenera i dati e la pagina si
+accorge dei cambiamenti da sola. Il pulsante **"Aggiorna"** in alto a destra
+ricarica i dati freschi senza lasciare la pagina. Per forzare una
+rigenerazione immediata c'e sempre il
+[workflow GitHub](https://github.com/andriatz/bandi-kode/actions/workflows/update.yml)
+(clicca "Run workflow").
 
 ## Installalo su ogni dispositivo
 
