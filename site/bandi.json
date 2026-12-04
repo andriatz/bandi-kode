@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-03T18:28:57",
- "tot_bandi_portale": 363,
- "tot_rilevanti": 14,
- "nuovi": 0,
+ "ts": "2026-12-04T09:45:25",
+ "tot_bandi_portale": 352,
+ "tot_rilevanti": 17,
+ "nuovi": 3,
  "bandi": [
   {
    "id": "1102438",
@@ -133,6 +133,22 @@
    "nuovo": false
   },
   {
+   "id": "1131661",
+   "oggetto": "Sondaggio di Mercato - Contributi per la sicurezza cibernetica degli Enti locali. Legge regionale n. 12/2025, art. 6, comma 16” – Annualità 2026 - Documento Comunale di Sicurezza Cibernetica - affidamento diretto (Art. 50 comma 1, lett. b) del D.Lgs n° 36/2023 – C.U.P. B99I26002130002",
+   "ente": "COMUNE DI SETZU",
+   "importo": "8.196,72",
+   "scadenza": "2026-12-09T09:00:00",
+   "pubblicazione": "2026-12-04T07:34:15",
+   "cpv": "72600000-6 - Servizi di consulenza e assistenza informatica",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1131661&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T09:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  },
+  {
    "id": "1130879",
    "oggetto": "Rinnovo licenza e servizio di manutenzione e gestione firewall",
    "ente": "COMUNE DI VILLASOR",
@@ -212,6 +228,38 @@
     "Software & ICT"
    ],
    "nuovo": false
+  },
+  {
+   "id": "1118744",
+   "oggetto": "Servizio di Direzione dell'esecuzione del contratto relativo all'affidamento del Servizio di “Aggiornamento delle Banche Dati del SITR”",
+   "ente": "Regione Autonoma della Sardegna",
+   "importo": "209.000,00",
+   "scadenza": "2026-12-14T13:00:00",
+   "pubblicazione": "2026-12-04T10:07:21",
+   "cpv": "71354000-4 - Servizi di cartografia",
+   "tipo_procedura": "Negoziata",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1118744&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T13:00:00",
+   "categorie": [
+    "GIS & Rilievo 3D"
+   ],
+   "nuovo": true
+  },
+  {
+   "id": "1122498",
+   "oggetto": "Affidamento diretto art. 50, comma 1, lett b del \"Servizio di rilievo topografico dell’argine destro del Fiume Posada dal guado di Adu ‘e Mesu sino a valle della SS125, in supporto alle attività di Progettazione e del Procedimento Espropriativo nell’ambito dell’intervento denominato “Lavori di realizzazione di uno stradello carrabile al piede dell’argine destro del Rio Posada, lato campagna” CUP: I51B25000270002”.",
+   "ente": "CONSORZIO DI BONIFICA DELLA SARDEGNA CENTRALE",
+   "importo": "15.000,00",
+   "scadenza": "2026-12-15T09:00:00",
+   "pubblicazione": "2026-12-04T09:20:07",
+   "cpv": "71351810-4 - Servizi topografici",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1122498&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T09:00:00",
+   "categorie": [
+    "GIS & Rilievo 3D"
+   ],
+   "nuovo": true
   },
   {
    "id": "1122071",
