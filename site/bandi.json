@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-04T19:12:29",
- "tot_bandi_portale": 360,
+ "ts": "2026-12-05T02:30:03",
+ "tot_bandi_portale": 359,
  "tot_rilevanti": 18,
- "nuovi": 4,
+ "nuovi": 0,
  "bandi": [
   {
    "id": "1116324",
@@ -114,7 +114,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1130879",
@@ -162,7 +162,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1125125",
@@ -195,7 +195,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1133826",
@@ -211,7 +211,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1102239",
