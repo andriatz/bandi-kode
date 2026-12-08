@@ -1,25 +1,9 @@
 {
- "ts": "2026-12-07T15:35:09",
- "tot_bandi_portale": 330,
- "tot_rilevanti": 16,
- "nuovi": 1,
+ "ts": "2026-12-08T05:07:37",
+ "tot_bandi_portale": 325,
+ "tot_rilevanti": 15,
+ "nuovi": 0,
  "bandi": [
-  {
-   "id": "1120046",
-   "oggetto": "Servizio di assistenza alle piattaforme tecnologiche RILeVA e Nuoro Cittadinanza attiva",
-   "ente": "COMUNE DI NUORO",
-   "importo": "10.200,00",
-   "scadenza": "2026-12-07T23:59:00",
-   "pubblicazione": "2026-12-02T10:06:51",
-   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1120046&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-07T23:59:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
   {
    "id": "1127535",
    "oggetto": "(Fasc. 2026/36 cl. 06075) SERVIZIO DI ASSISTENZA E MANUTENZIONE DI SOFTWARE PER LA GESTIONE DEL SUOLO PUBBLICO",
@@ -211,7 +195,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1118744",
