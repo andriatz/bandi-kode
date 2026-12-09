@@ -1,122 +1,9 @@
 {
- "ts": "2026-12-09T04:51:37",
- "tot_bandi_portale": 314,
- "tot_rilevanti": 15,
- "nuovi": 0,
+ "ts": "2026-12-09T21:15:14",
+ "tot_bandi_portale": 316,
+ "tot_rilevanti": 12,
+ "nuovi": 4,
  "bandi": [
-  {
-   "id": "1127535",
-   "oggetto": "(Fasc. 2026/36 cl. 06075) SERVIZIO DI ASSISTENZA E MANUTENZIONE DI SOFTWARE PER LA GESTIONE DEL SUOLO PUBBLICO",
-   "ente": "COMUNE DI SASSARI",
-   "importo": "139.900,00",
-   "scadenza": "2026-12-09T09:00:00",
-   "pubblicazione": "2026-12-03T17:18:09",
-   "cpv": "48900000-7 - Pacchetti software e sistemi informatici vari",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1127535&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T09:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1131661",
-   "oggetto": "Sondaggio di Mercato - Contributi per la sicurezza cibernetica degli Enti locali. Legge regionale n. 12/2025, art. 6, comma 16” – Annualità 2026 - Documento Comunale di Sicurezza Cibernetica - affidamento diretto (Art. 50 comma 1, lett. b) del D.Lgs n° 36/2023 – C.U.P. B99I26002130002",
-   "ente": "COMUNE DI SETZU",
-   "importo": "8.196,72",
-   "scadenza": "2026-12-09T09:00:00",
-   "pubblicazione": "2026-12-04T07:34:15",
-   "cpv": "72600000-6 - Servizi di consulenza e assistenza informatica",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1131661&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T09:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1135412",
-   "oggetto": "assistenza e redazione-predisposizione del Documento Comunale di Sicurezza Cibernetica",
-   "ente": "COMUNE DI SORRADILE",
-   "importo": "8.196,70",
-   "scadenza": "2026-12-09T11:00:00",
-   "pubblicazione": "2026-12-04T18:17:01",
-   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1135412&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T11:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1130879",
-   "oggetto": "Rinnovo licenza e servizio di manutenzione e gestione firewall",
-   "ente": "COMUNE DI VILLASOR",
-   "importo": "1.900,00",
-   "scadenza": "2026-12-09T11:30:00",
-   "pubblicazione": "2026-12-03T17:16:27",
-   "cpv": "72500000-0 - Servizi informatici",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1130879&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T11:30:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1115953",
-   "oggetto": "Acquisizione, ai sensi dell'articolo 76, comma 2 lett. b), n. 3), del decreto legislativo 31 marzo 2023, n. 36, dei servizi connessi all'utilizzo di Arianna4Work: canone annuale di aggiornamento, per il biennio 2027–2028, dell’istanza base on premise (3 utenze comprese e 11 utenze aggiuntive); canone annuale per l’aggiornamento (biennio 2027–2028) dell’istanza stage in modalità Saas (5 utenze); pacchetto di assistenza-formazione (biennio 2027–2028) da 24 ore annue.",
-   "ente": "Regione Autonoma della Sardegna",
-   "importo": "24.672,00",
-   "scadenza": "2026-12-09T12:00:00",
-   "pubblicazione": "2026-12-02T17:15:28",
-   "cpv": "48600000-4 - Pacchetti software operativi e base dati",
-   "tipo_procedura": "Negoziata",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1115953&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T12:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1132965",
-   "oggetto": "Affidamento diretto ai sensi dell’art. 50, comma 1, lett. b), del D. lgs n. 36 del 31 marzo 2023, mediante Richiesta di Offerta (RdO) tramite la piattaforma SardegnaCAT, del Servizio di “Digitalizzazione documentale, catalogazione informatizzata degli archivi tecnici e amministrativi del Servizio Tutela del Paesaggio Sardegna Centrale sede di Nuoro e sede di Oristano",
-   "ente": "Regione Autonoma della Sardegna",
-   "importo": "87.940,00",
-   "scadenza": "2026-12-09T12:00:00",
-   "pubblicazione": "2026-12-04T12:55:15",
-   "cpv": "72200000-7 - Programmazione di software e servizi di consulenza",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1132965&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T12:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1125125",
-   "oggetto": "Affidamento del servizio di gestione del procedimento sanzionatorio di competenza della Polizia Locale mediante apposita piattaforma e sistema informativo cloud.",
-   "ente": "COMUNE DI VILLACIDRO",
-   "importo": "7.525,00",
-   "scadenza": "2026-12-09T20:00:00",
-   "pubblicazione": "2026-12-02T18:09:49",
-   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1125125&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T20:00:00",
-   "categorie": [
-    "AI & Data Science",
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
   {
    "id": "1134052",
    "oggetto": "Fornitura e installazione licenze Sophos Endpoint",
@@ -127,7 +14,7 @@
    "cpv": "48900000-7 - Pacchetti software e sistemi informatici vari",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Forniture",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1134052&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T23:59:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1134052&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T23:59:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -143,7 +30,7 @@
    "cpv": "72500000-0 - Servizi informatici",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1133826&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-10T09:30:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1133826&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-10T09:30:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -175,11 +62,44 @@
    "cpv": "48321000-4 - Pacchetti software per disegno assistito dal calcolatore (CAD)",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Forniture",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1107698&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-10T10:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1107698&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-10T10:00:00",
    "categorie": [
     "Software & ICT"
    ],
    "nuovo": false
+  },
+  {
+   "id": "1144817",
+   "oggetto": "“Servizio triennale di “Sito Web Istituzionale, Sportello Digitale del Cittadino, Integrazione PagoPA, caselle mail, Amministrazione Trasparente e servizi connessi”",
+   "ente": "UNIONE DEI COMUNI DEL PARTEOLLA E BASSO CAMPIDANO",
+   "importo": "11.700,00",
+   "scadenza": "2026-12-11T14:00:00",
+   "pubblicazione": "2026-12-09T19:45:40",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144817&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T14:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  },
+  {
+   "id": "1139242",
+   "oggetto": "Affidamento del servizio di realizzazione di gemello digitale (virtual tour 3D) nelle Grotte del Bue Marino (Ramo Nord) e nella Grotta di Ispinigoli",
+   "ente": "COMUNE DI DORGALI",
+   "importo": "61.475,41",
+   "scadenza": "2026-12-13T23:59:00",
+   "pubblicazione": "2026-12-09T09:31:54",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1139242&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T23:59:00",
+   "categorie": [
+    "AI & Data Science",
+    "Software & ICT"
+   ],
+   "nuovo": true
   },
   {
    "id": "1137230",
@@ -244,6 +164,38 @@
     "GIS & Rilievo 3D"
    ],
    "nuovo": false
+  },
+  {
+   "id": "1144196",
+   "oggetto": "RDO ai sensi dell'art. 50 comma 1 lettera b) del D.Lgs. 36/2023, finalizzata all’affidamento per la fornitura di un servizio specialistico a supporto alla validazione di mercato e del business mediante metodologie avanzate e strumenti tecnologici di analisi e simulazione nell’ambito delle attività dello Sportello Startup",
+   "ente": "SARDEGNA RICERCHE",
+   "importo": "79.200,00",
+   "scadenza": "2026-12-16T12:00:00",
+   "pubblicazione": "2026-12-09T17:20:20",
+   "cpv": "98300000-6 - Servizi vari",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144196&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T12:00:00",
+   "categorie": [
+    "Ottimizzazione & Simulazione"
+   ],
+   "nuovo": true
+  },
+  {
+   "id": "1144727",
+   "oggetto": "Servizio di assistenza sistemistica a consumo (160 ore) fino al 31.12.27 incluso rinnovo annuale Suite BusinessLog e antivirus con servizio MDR",
+   "ente": "ENTE ACQUE DELLA SARDEGNA",
+   "importo": "31.000,00",
+   "scadenza": "2026-12-16T12:00:00",
+   "pubblicazione": "2026-12-09T19:30:50",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144727&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T12:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
   }
  ]
 }
