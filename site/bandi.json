@@ -1,73 +1,9 @@
 {
- "ts": "2026-12-09T21:15:14",
- "tot_bandi_portale": 316,
- "tot_rilevanti": 12,
- "nuovi": 4,
+ "ts": "2026-12-10T10:29:49",
+ "tot_bandi_portale": 303,
+ "tot_rilevanti": 9,
+ "nuovi": 0,
  "bandi": [
-  {
-   "id": "1134052",
-   "oggetto": "Fornitura e installazione licenze Sophos Endpoint",
-   "ente": "COMUNE DI VILLASOR",
-   "importo": "870,00",
-   "scadenza": "2026-12-09T23:59:00",
-   "pubblicazione": "2026-12-04T13:31:37",
-   "cpv": "48900000-7 - Pacchetti software e sistemi informatici vari",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Forniture",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1134052&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-09T23:59:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1133826",
-   "oggetto": "Servizio di sicurezza informatica",
-   "ente": "COMUNE DI VILLASOR",
-   "importo": "2.450,00",
-   "scadenza": "2026-12-10T09:30:00",
-   "pubblicazione": "2026-12-04T13:25:33",
-   "cpv": "72500000-0 - Servizi informatici",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1133826&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-10T09:30:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1102239",
-   "oggetto": "Servizio software TLM Webe Librami. Biblio Small per 23 Biblioteche aderenti al Sistema Bibliotecario Integrato Nord Ogliastra.",
-   "ente": "COMUNE DI BAUNEI",
-   "importo": "34.914,00",
-   "scadenza": "2026-12-10T10:00:00",
-   "pubblicazione": "2026-11-26T10:22:55",
-   "cpv": "48160000-7 - Pacchetti software per biblioteche",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1102239&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-10T10:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1107698",
-   "oggetto": "Bando Rettificato - Acquisto della licenze d’uso a canone annuale del software Sketchup Studio per il Servizio Progetti e Costruzioni.",
-   "ente": "ENTE ACQUE DELLA SARDEGNA",
-   "importo": "1.000,00",
-   "scadenza": "2026-12-10T10:00:00",
-   "pubblicazione": "2026-11-27T12:18:20",
-   "cpv": "48321000-4 - Pacchetti software per disegno assistito dal calcolatore (CAD)",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Forniture",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1107698&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-10T10:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
   {
    "id": "1144817",
    "oggetto": "“Servizio triennale di “Sito Web Istituzionale, Sportello Digitale del Cittadino, Integrazione PagoPA, caselle mail, Amministrazione Trasparente e servizi connessi”",
@@ -82,7 +18,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1139242",
@@ -99,7 +35,23 @@
     "AI & Data Science",
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
+  },
+  {
+   "id": "1107698",
+   "oggetto": "Bando Rettificato - Acquisto della licenze d’uso a canone annuale del software Sketchup Studio per il Servizio Progetti e Costruzioni.",
+   "ente": "ENTE ACQUE DELLA SARDEGNA",
+   "importo": "1.000,00",
+   "scadenza": "2026-12-14T10:00:00",
+   "pubblicazione": "2026-11-27T12:18:20",
+   "cpv": "48321000-4 - Pacchetti software per disegno assistito dal calcolatore (CAD)",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Forniture",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1107698&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T10:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": false
   },
   {
    "id": "1137230",
@@ -179,7 +131,7 @@
    "categorie": [
     "Ottimizzazione & Simulazione"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1144727",
@@ -195,7 +147,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   }
  ]
 }
