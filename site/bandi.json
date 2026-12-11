@@ -1,57 +1,9 @@
 {
- "ts": "2026-12-11T05:58:25",
- "tot_bandi_portale": 330,
- "tot_rilevanti": 14,
- "nuovi": 5,
+ "ts": "2026-12-11T23:40:50",
+ "tot_bandi_portale": 346,
+ "tot_rilevanti": 15,
+ "nuovi": 3,
  "bandi": [
-  {
-   "id": "1144699",
-   "oggetto": "SERVIZIO DI ABBONAMENTO ANNUALE ALLA PIATTAFORMA DIGITALE “MEDIALIBRARYONLINE” (MLOL) E FORNITURA DI CREDITO PREPAGATO PER L’ACCESSO AI CONTENUTI DELLO SHOP DIGITALE PER LE BIBLIOTECHE ADERENTI AL SISTEMA BIBLIOTECARIO “MONTE LINAS” – ANNUALITÀ 2027",
-   "ente": "PROVINCIA DEL MEDIO CAMPIDANO",
-   "importo": "7.000,00",
-   "scadenza": "2026-12-11T13:00:00",
-   "pubblicazione": "2026-12-10T15:13:43",
-   "cpv": "72322000-8 - Servizi di gestione dati",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144699&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T13:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": true
-  },
-  {
-   "id": "1144817",
-   "oggetto": "“Servizio triennale di “Sito Web Istituzionale, Sportello Digitale del Cittadino, Integrazione PagoPA, caselle mail, Amministrazione Trasparente e servizi connessi”",
-   "ente": "UNIONE DEI COMUNI DEL PARTEOLLA E BASSO CAMPIDANO",
-   "importo": "11.700,00",
-   "scadenza": "2026-12-11T14:00:00",
-   "pubblicazione": "2026-12-09T19:45:40",
-   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144817&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T14:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1150238",
-   "oggetto": "Servizio di assistenza alle piattaforme tecnologiche RILeVA e Nuoro Cittadinanza attiva",
-   "ente": "COMUNE DI NUORO",
-   "importo": "10.200,00",
-   "scadenza": "2026-12-11T23:59:00",
-   "pubblicazione": "2026-12-10T16:25:44",
-   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1150238&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T23:59:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": true
-  },
   {
    "id": "1139242",
    "oggetto": "Affidamento del servizio di realizzazione di gemello digitale (virtual tour 3D) nelle Grotte del Bue Marino (Ramo Nord) e nella Grotta di Ispinigoli",
@@ -79,7 +31,7 @@
    "cpv": "48321000-4 - Pacchetti software per disegno assistito dal calcolatore (CAD)",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Forniture",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1107698&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T10:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1107698&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T10:00:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -95,7 +47,7 @@
    "cpv": "72250000-2 - Servizi di manutenzione di sistemi e di assistenza",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1137230&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T11:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1137230&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-14T11:00:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -127,11 +79,43 @@
    "cpv": "71351810-4 - Servizi topografici",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1122498&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T09:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1122498&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T09:00:00",
    "categorie": [
     "GIS & Rilievo 3D"
    ],
    "nuovo": false
+  },
+  {
+   "id": "1152599",
+   "oggetto": "Affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) D.Lgs. 36/2023 servizio di connettività internet presso la sede degli uffici comunali di via Ferracciu – Nuoro.",
+   "ente": "COMUNE DI NUORO",
+   "importo": "2.400,00",
+   "scadenza": "2026-12-15T10:00:00",
+   "pubblicazione": "2026-12-11T13:33:40",
+   "cpv": "72400000-4 - Servizi di Internet",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1152599&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T10:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  },
+  {
+   "id": "1153149",
+   "oggetto": "Affidamento diretto, ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs 36 del 31/03/2023, del Servizio di manutenzione, assistenza tecnica e servizi hosting e cloud relativi agli applicativi gestionali in uso presso l’Ente per anni 3 (tre)",
+   "ente": "CONSORZIO TURISTICO ' SA CORONA ARRUBIA '",
+   "importo": "34.827,00",
+   "scadenza": "2026-12-15T14:00:00",
+   "pubblicazione": "2026-12-11T14:52:47",
+   "cpv": "72500000-0 - Servizi informatici",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1153149&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T14:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
   },
   {
    "id": "1133217",
@@ -147,7 +131,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1149474",
@@ -163,7 +147,7 @@
    "categorie": [
     "GIS & Rilievo 3D"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1122071",
@@ -175,7 +159,7 @@
    "cpv": "71354300-7 - Servizi catastali",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1122071&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T11:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1122071&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T11:00:00",
    "categorie": [
     "GIS & Rilievo 3D"
    ],
@@ -214,6 +198,22 @@
    "nuovo": false
   },
   {
+   "id": "1144817",
+   "oggetto": "Bando Rettificato - “Servizio triennale di “Sito Web Istituzionale, Sportello Digitale del Cittadino, Integrazione PagoPA, caselle mail, Amministrazione Trasparente e servizi connessi”",
+   "ente": "UNIONE DEI COMUNI DEL PARTEOLLA E BASSO CAMPIDANO",
+   "importo": "11.700,00",
+   "scadenza": "2026-12-16T12:00:00",
+   "pubblicazione": "2026-12-09T19:45:40",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144817&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T12:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": false
+  },
+  {
    "id": "1143447",
    "oggetto": "Abbonamento banca dati giuridica ONEPA",
    "ente": "COMUNE DI OLBIA",
@@ -226,6 +226,22 @@
    "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1143447&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T16:00:00",
    "categorie": [
     "Software & ICT"
+   ],
+   "nuovo": false
+  },
+  {
+   "id": "1152617",
+   "oggetto": "Accordo Quadro della durata di 48 mesi con un unico operatore economico per la fornitura di materiali, prodotti, manufatti, componenti, attrezzature, utensili, ferramenta e accessori destinati agli interventi in amministrazione diretta sul patrimonio immobiliare nella disponibilità della ASL n. 8 di Cagliari. Approvazione del progetto e avvio della procedura di affidamento diretto – CPV 44190000-8.",
+   "ente": "AZIENDA SOCIO SANITARIA LOCALE N. 8 DI CAGLIARI",
+   "importo": "139.999,99",
+   "scadenza": "2026-12-18T12:00:00",
+   "pubblicazione": "2026-12-11T14:28:14",
+   "cpv": "44190000-8 - Materiali da costruzione vari",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Forniture",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1152617&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-18T12:00:00",
+   "categorie": [
+    "Asset & Infrastrutture"
    ],
    "nuovo": true
   }
