@@ -1,9 +1,25 @@
 {
- "ts": "2026-12-10T10:29:49",
- "tot_bandi_portale": 303,
- "tot_rilevanti": 9,
- "nuovi": 0,
+ "ts": "2026-12-11T05:58:25",
+ "tot_bandi_portale": 330,
+ "tot_rilevanti": 14,
+ "nuovi": 5,
  "bandi": [
+  {
+   "id": "1144699",
+   "oggetto": "SERVIZIO DI ABBONAMENTO ANNUALE ALLA PIATTAFORMA DIGITALE “MEDIALIBRARYONLINE” (MLOL) E FORNITURA DI CREDITO PREPAGATO PER L’ACCESSO AI CONTENUTI DELLO SHOP DIGITALE PER LE BIBLIOTECHE ADERENTI AL SISTEMA BIBLIOTECARIO “MONTE LINAS” – ANNUALITÀ 2027",
+   "ente": "PROVINCIA DEL MEDIO CAMPIDANO",
+   "importo": "7.000,00",
+   "scadenza": "2026-12-11T13:00:00",
+   "pubblicazione": "2026-12-10T15:13:43",
+   "cpv": "72322000-8 - Servizi di gestione dati",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144699&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T13:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  },
   {
    "id": "1144817",
    "oggetto": "“Servizio triennale di “Sito Web Istituzionale, Sportello Digitale del Cittadino, Integrazione PagoPA, caselle mail, Amministrazione Trasparente e servizi connessi”",
@@ -21,6 +37,22 @@
    "nuovo": false
   },
   {
+   "id": "1150238",
+   "oggetto": "Servizio di assistenza alle piattaforme tecnologiche RILeVA e Nuoro Cittadinanza attiva",
+   "ente": "COMUNE DI NUORO",
+   "importo": "10.200,00",
+   "scadenza": "2026-12-11T23:59:00",
+   "pubblicazione": "2026-12-10T16:25:44",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1150238&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-11T23:59:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  },
+  {
    "id": "1139242",
    "oggetto": "Affidamento del servizio di realizzazione di gemello digitale (virtual tour 3D) nelle Grotte del Bue Marino (Ramo Nord) e nella Grotta di Ispinigoli",
    "ente": "COMUNE DI DORGALI",
@@ -30,7 +62,7 @@
    "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1139242&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T23:59:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1139242&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T23:59:00",
    "categorie": [
     "AI & Data Science",
     "Software & ICT"
@@ -102,6 +134,38 @@
    "nuovo": false
   },
   {
+   "id": "1133217",
+   "oggetto": "\"Servizio di consulenza specialistica per la perimetrazione di beni paesaggistici nell’ambito dell’aggiornamento del Piano Paesaggistico Regionale (PPR)”, ai sensi dell’art. 50, comma 1, lett. b), del D.lgs n. 36 del 31 marzo 2023. Importo stimato del servizio: 39.000 euro (oneri previdenziali e assistenziali e IVA esclusi)",
+   "ente": "Regione Autonoma della Sardegna",
+   "importo": "39.000,00",
+   "scadenza": "2026-12-15T23:59:00",
+   "pubblicazione": "2026-12-10T14:14:56",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1133217&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T23:59:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  },
+  {
+   "id": "1149474",
+   "oggetto": "Affidamento dell’incarico di servizi per il potenziamento Obiettivi Sociali “Fondo di Solidarietà Comunale anno 2026/2027”",
+   "ente": "COMUNE DI BUGGERRU",
+   "importo": "17.402,01",
+   "scadenza": "2026-12-16T10:00:00",
+   "pubblicazione": "2026-12-10T13:55:54",
+   "cpv": "85320000-8 - Servizi sociali",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1149474&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T10:00:00",
+   "categorie": [
+    "GIS & Rilievo 3D"
+   ],
+   "nuovo": true
+  },
+  {
    "id": "1122071",
    "oggetto": "Incarico di regolarizzazione catastale, frazionamento e allineamento cartografico di parte del comparto territoriale del Piano di Zona 167 “Putzu-Sas Cortes”. Foglio 10 mappale 163 e limitrofi e 234 e limitrofi.",
    "ente": "COMUNE DI BORORE",
@@ -148,6 +212,22 @@
     "Software & ICT"
    ],
    "nuovo": false
+  },
+  {
+   "id": "1143447",
+   "oggetto": "Abbonamento banca dati giuridica ONEPA",
+   "ente": "COMUNE DI OLBIA",
+   "importo": "4.999,00",
+   "scadenza": "2026-12-16T16:00:00",
+   "pubblicazione": "2026-12-10T13:33:22",
+   "cpv": "72320000-4 - Servizi di banche dati",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1143447&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T16:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
   }
  ]
 }
