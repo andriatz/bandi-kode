@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-11T23:40:50",
- "tot_bandi_portale": 346,
+ "ts": "2026-12-12T14:54:29",
+ "tot_bandi_portale": 353,
  "tot_rilevanti": 15,
- "nuovi": 3,
+ "nuovi": 0,
  "bandi": [
   {
    "id": "1139242",
@@ -99,7 +99,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1153149",
@@ -115,7 +115,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1133217",
@@ -243,7 +243,7 @@
    "categorie": [
     "Asset & Infrastrutture"
    ],
-   "nuovo": true
+   "nuovo": false
   }
  ]
 }
