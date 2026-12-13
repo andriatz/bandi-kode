@@ -1,26 +1,9 @@
 {
- "ts": "2026-12-13T06:29:36",
- "tot_bandi_portale": 352,
- "tot_rilevanti": 15,
+ "ts": "2026-12-13T23:53:37",
+ "tot_bandi_portale": 348,
+ "tot_rilevanti": 14,
  "nuovi": 0,
  "bandi": [
-  {
-   "id": "1139242",
-   "oggetto": "Affidamento del servizio di realizzazione di gemello digitale (virtual tour 3D) nelle Grotte del Bue Marino (Ramo Nord) e nella Grotta di Ispinigoli",
-   "ente": "COMUNE DI DORGALI",
-   "importo": "61.475,41",
-   "scadenza": "2026-12-13T23:59:00",
-   "pubblicazione": "2026-12-09T09:31:54",
-   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1139242&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-13T23:59:00",
-   "categorie": [
-    "AI & Data Science",
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
   {
    "id": "1107698",
    "oggetto": "Bando Rettificato - Acquisto della licenze d’uso a canone annuale del software Sketchup Studio per il Servizio Progetti e Costruzioni.",
