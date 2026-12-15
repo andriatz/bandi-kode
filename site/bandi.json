@@ -1,41 +1,9 @@
 {
- "ts": "2026-12-14T14:23:05",
- "tot_bandi_portale": 329,
+ "ts": "2026-12-15T11:34:14",
+ "tot_bandi_portale": 334,
  "tot_rilevanti": 14,
- "nuovi": 3,
+ "nuovi": 2,
  "bandi": [
-  {
-   "id": "1122498",
-   "oggetto": "Affidamento diretto art. 50, comma 1, lett b del \"Servizio di rilievo topografico dell’argine destro del Fiume Posada dal guado di Adu ‘e Mesu sino a valle della SS125, in supporto alle attività di Progettazione e del Procedimento Espropriativo nell’ambito dell’intervento denominato “Lavori di realizzazione di uno stradello carrabile al piede dell’argine destro del Rio Posada, lato campagna” CUP: I51B25000270002”.",
-   "ente": "CONSORZIO DI BONIFICA DELLA SARDEGNA CENTRALE",
-   "importo": "15.000,00",
-   "scadenza": "2026-12-15T09:00:00",
-   "pubblicazione": "2026-12-04T09:20:07",
-   "cpv": "71351810-4 - Servizi topografici",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1122498&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T09:00:00",
-   "categorie": [
-    "GIS & Rilievo 3D"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1152599",
-   "oggetto": "Affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) D.Lgs. 36/2023 servizio di connettività internet presso la sede degli uffici comunali di via Ferracciu – Nuoro.",
-   "ente": "COMUNE DI NUORO",
-   "importo": "2.400,00",
-   "scadenza": "2026-12-15T10:00:00",
-   "pubblicazione": "2026-12-11T13:33:40",
-   "cpv": "72400000-4 - Servizi di Internet",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1152599&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T10:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
   {
    "id": "1153149",
    "oggetto": "Affidamento diretto, ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs 36 del 31/03/2023, del Servizio di manutenzione, assistenza tecnica e servizi hosting e cloud relativi agli applicativi gestionali in uso presso l’Ente per anni 3 (tre)",
@@ -126,7 +94,7 @@
    "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144727&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T12:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1144727&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T12:00:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -158,7 +126,7 @@
    "cpv": "72320000-4 - Servizi di banche dati",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1143447&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T16:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1143447&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T16:00:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -179,7 +147,7 @@
     "AI & Data Science",
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1151724",
@@ -192,6 +160,22 @@
    "tipo_procedura": "Negoziata",
    "contratto": "Forniture",
    "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1151724&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-17T12:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": false
+  },
+  {
+   "id": "1160538",
+   "oggetto": "servizio di gestione sportello per il supporto digitale della Citta Metropolitana di Cagliari",
+   "ente": "CITTA' METROPOLITANA DI CAGLIARI",
+   "importo": "25.500,00",
+   "scadenza": "2026-12-17T13:00:00",
+   "pubblicazione": "2026-12-14T17:12:06",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1160538&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-17T13:00:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -226,6 +210,22 @@
    "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1157014&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T10:00:00",
    "categorie": [
     "GIS & Rilievo 3D",
+    "Software & ICT"
+   ],
+   "nuovo": false
+  },
+  {
+   "id": "1159839",
+   "oggetto": "RINNOVO 2027 + POSADA ROSAS Rinnovo annuale + aggiunta della posada di Rosas",
+   "ente": "FONDAZIONE CAMMINO MINERARIO DI SANTA BARBARA",
+   "importo": "6.401,68",
+   "scadenza": "2026-12-23T10:00:00",
+   "pubblicazione": "2026-12-14T15:26:23",
+   "cpv": "72416000-9 - Fornitori di servizi di applicazioni",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1159839&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-23T10:00:00",
+   "categorie": [
     "Software & ICT"
    ],
    "nuovo": true
