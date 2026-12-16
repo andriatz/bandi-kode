@@ -1,41 +1,9 @@
 {
- "ts": "2026-12-15T11:34:14",
- "tot_bandi_portale": 334,
- "tot_rilevanti": 14,
- "nuovi": 2,
+ "ts": "2026-12-16T05:59:44",
+ "tot_bandi_portale": 371,
+ "tot_rilevanti": 15,
+ "nuovi": 3,
  "bandi": [
-  {
-   "id": "1153149",
-   "oggetto": "Affidamento diretto, ai sensi dell’art. 50 comma 1 lett. b) del D. Lgs 36 del 31/03/2023, del Servizio di manutenzione, assistenza tecnica e servizi hosting e cloud relativi agli applicativi gestionali in uso presso l’Ente per anni 3 (tre)",
-   "ente": "CONSORZIO TURISTICO ' SA CORONA ARRUBIA '",
-   "importo": "34.827,00",
-   "scadenza": "2026-12-15T14:00:00",
-   "pubblicazione": "2026-12-11T14:52:47",
-   "cpv": "72500000-0 - Servizi informatici",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1153149&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T14:00:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
-  {
-   "id": "1133217",
-   "oggetto": "\"Servizio di consulenza specialistica per la perimetrazione di beni paesaggistici nell’ambito dell’aggiornamento del Piano Paesaggistico Regionale (PPR)”, ai sensi dell’art. 50, comma 1, lett. b), del D.lgs n. 36 del 31 marzo 2023. Importo stimato del servizio: 39.000 euro (oneri previdenziali e assistenziali e IVA esclusi)",
-   "ente": "Regione Autonoma della Sardegna",
-   "importo": "39.000,00",
-   "scadenza": "2026-12-15T23:59:00",
-   "pubblicazione": "2026-12-10T14:14:56",
-   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
-   "tipo_procedura": "Affidamento Diretto",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1133217&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-15T23:59:00",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": false
-  },
   {
    "id": "1149474",
    "oggetto": "Affidamento dell’incarico di servizi per il potenziamento Obiettivi Sociali “Fondo di Solidarietà Comunale anno 2026/2027”",
@@ -46,7 +14,7 @@
    "cpv": "85320000-8 - Servizi sociali",
    "tipo_procedura": "Affidamento Diretto",
    "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1149474&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T10:00:00",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1149474&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T10:00:00",
    "categorie": [
     "GIS & Rilievo 3D"
    ],
@@ -117,6 +85,22 @@
    "nuovo": false
   },
   {
+   "id": "1165995",
+   "oggetto": "Affidamento diretto ai sensi dell’art. 50 comma 1 lett. b) D.Lgs. 36/2023 servizio di connettività internet presso la sede degli uffici comunali di via Ferracciu – Nuoro.",
+   "ente": "COMUNE DI NUORO",
+   "importo": "2.400,00",
+   "scadenza": "2026-12-16T13:00:00",
+   "pubblicazione": "2026-12-15T16:52:18",
+   "cpv": "72400000-4 - Servizi di Internet",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1165995&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-16T13:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  },
+  {
    "id": "1143447",
    "oggetto": "Abbonamento banca dati giuridica ONEPA",
    "ente": "COMUNE DI OLBIA",
@@ -179,6 +163,22 @@
    "categorie": [
     "Software & ICT"
    ],
+   "nuovo": false
+  },
+  {
+   "id": "1160567",
+   "oggetto": "“Manutenzione straordinaria e ordinaria annuale, servizio dati Olinda e analisi dati del sistema di monitoraggio microclimatico della “Tomba dipinta di Mandra Antine” inerente all’intervento denominato “Restauro della Tomba dipinta di Mandra Antine”",
+   "ente": "COMUNE DI THIESI",
+   "importo": "6.750,00",
+   "scadenza": "2026-12-18T11:00:00",
+   "pubblicazione": "2026-12-15T12:50:02",
+   "cpv": "71700000-5 - Servizi di monitoraggio e controllo",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1160567&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-18T11:00:00",
+   "categorie": [
+    "AI & Data Science"
+   ],
    "nuovo": true
   },
   {
@@ -196,6 +196,22 @@
     "Asset & Infrastrutture"
    ],
    "nuovo": false
+  },
+  {
+   "id": "1162657",
+   "oggetto": "Attivazione dei Servizi Biblioteconomici periferici della Biblioteca Comunale e personale coadiutore. Anno 2027",
+   "ente": "COMUNE DI CARLOFORTE",
+   "importo": "54.600,00",
+   "scadenza": "2026-12-21T09:00:00",
+   "pubblicazione": "2026-12-15T15:44:50",
+   "cpv": "48161000-4 - Sistema di gestione di biblioteca",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1162657&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T09:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
   },
   {
    "id": "1157014",
@@ -228,7 +244,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   }
  ]
 }
