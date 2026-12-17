@@ -1,25 +1,9 @@
 {
- "ts": "2026-12-16T17:21:40",
- "tot_bandi_portale": 380,
- "tot_rilevanti": 16,
- "nuovi": 8,
+ "ts": "2026-12-17T00:15:25",
+ "tot_bandi_portale": 373,
+ "tot_rilevanti": 17,
+ "nuovi": 2,
  "bandi": [
-  {
-   "id": "1172676",
-   "oggetto": "AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023, DEL SERVIZIO DI SUPPORTO INFORMATICO PER LO SVOLGIMENTO DELLA PROVA SCRITTA IN MODALITÀ TELEMATICA O IN PRESENZA, COMPRENSIVO DELLA MESSA A DISPOSIZIONE DELLA PIATTAFORMA SOFTWARE, DELLE DOTAZIONI HARDWARE NECESSARIE E DELL’ASSISTENZA TECNICA IN PRESENZA, NELL’AMBITO DELLA PROCEDURA CONCORSUALE PER L’ASSUNZIONE DI PERSONALE PRESSO LA C.M. GENNARGENTU MANDROLISAI.",
-   "ente": "COMUNITA' MONTANA DEL GENNARGENTU MANDROLISAI",
-   "importo": "4.000,00",
-   "scadenza": "2026-12-16T18:18:37.700",
-   "pubblicazione": "2026-12-16T18:18:37",
-   "cpv": "72600000-6 - Servizi di consulenza e assistenza informatica",
-   "tipo_procedura": "",
-   "contratto": "Servizi",
-   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1172676&tipobando=Invito&RicQ=NO&VisQ=NO&tipoDoc=AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&xslt=XSLT_AFFIDAMENTO_SENZA_NEGOZIAZIONE_PORTALE&scadenzaBando=2026-12-16T18:18:37.700",
-   "categorie": [
-    "Software & ICT"
-   ],
-   "nuovo": true
-  },
   {
    "id": "1155703",
    "oggetto": "AFFIDAMENTO DIRETTO STRUTTURA DI GOVERNANCE DELL’INTELLIGENZA ARTIFICIALE",
@@ -83,7 +67,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1160567",
@@ -115,7 +99,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1152617",
@@ -144,6 +128,22 @@
    "tipo_procedura": "Negoziata",
    "contratto": "Servizi",
    "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1168374&tipobando=Bando&RicQ=NO&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-18T12:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": false
+  },
+  {
+   "id": "1173289",
+   "oggetto": "“Servizio triennale di “Sito Web Istituzionale, Sportello Digitale del Cittadino, Integrazione PagoPA, caselle mail, Amministrazione Trasparente e servizi connessi”",
+   "ente": "UNIONE DEI COMUNI DEL PARTEOLLA E BASSO CAMPIDANO",
+   "importo": "11.700,00",
+   "scadenza": "2026-12-18T14:00:00",
+   "pubblicazione": "2026-12-16T18:26:13",
+   "cpv": "72000000-5 - Servizi informatici: consulenza, sviluppo di software, Internet e supporto",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1173289&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-18T14:00:00",
    "categorie": [
     "Software & ICT"
    ],
@@ -196,6 +196,22 @@
    "categorie": [
     "Ottimizzazione & Simulazione"
    ],
+   "nuovo": false
+  },
+  {
+   "id": "1173488",
+   "oggetto": "AFFIDAMENTO DIRETTO del Servizio di digitalizzazione degli archivi comunali - con procedura sotto soglia, come disciplinata dall’art. 50, comma 1, lett. b) del D.lgs. n. 36/2023, mediante procedura elettronica su Sardegna CAT. Contributo regionale per la digitalizzazione degli archivi comunali (L.R. 11 settembre 2025, n. 24, art. 16, comma 5; DGR n. 50/28 del 24 settembre 2025), pratica SUS ID ARDIG-361 Importo a base di affidamento: €18.828,69 incluso eventuali oneri previdenziali, oltre iva di legge, per un importo massimo di € 22.971,00.",
+   "ente": "COMUNE DI OSCHIRI",
+   "importo": "27.636,88",
+   "scadenza": "2026-12-21T12:00:00",
+   "pubblicazione": "2026-12-16T19:09:48",
+   "cpv": "71356000-8 - Servizi tecnici",
+   "tipo_procedura": "Affidamento Diretto",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1173488&tipobando=Bando&RicQ=YES&VisQ=NO&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2026-12-21T12:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
    "nuovo": true
   },
   {
@@ -212,7 +228,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1168772",
@@ -228,7 +244,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1159839",
@@ -260,7 +276,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   }
  ]
 }
