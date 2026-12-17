@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-17T00:15:25",
- "tot_bandi_portale": 373,
+ "ts": "2026-12-17T06:00:50",
+ "tot_bandi_portale": 374,
  "tot_rilevanti": 17,
- "nuovi": 2,
+ "nuovi": 0,
  "bandi": [
   {
    "id": "1155703",
@@ -147,7 +147,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1162657",
@@ -212,7 +212,7 @@
    "categorie": [
     "Software & ICT"
    ],
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "1168341",
