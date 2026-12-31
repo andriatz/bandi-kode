@@ -1,7 +1,24 @@
 {
- "ts": "2026-12-31T01:06:25",
- "tot_bandi_portale": 116,
- "tot_rilevanti": 0,
- "nuovi": 0,
- "bandi": []
+ "ts": "2026-12-31T09:32:26",
+ "tot_bandi_portale": 121,
+ "tot_rilevanti": 1,
+ "nuovi": 1,
+ "bandi": [
+  {
+   "id": "1175473",
+   "oggetto": "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, PER L'AFFIDAMENTO DEI SERVIZI DI “CLOUD COMPUTING IN MODALITÀ SAAS (SOFTWARE AS A SERVICE), GESTIONE SISTEMISTICA, ASSISTENZA, MANUTENZIONE CORRETTIVA, ADEGUATIVA, EVOLUTIVA, AFFIANCAMENTO E CHANGE MANAGEMENT ED ESPANSIONE PER LA GESTIONE DEL POLO REGIONALE SBN SARDEGNA (CAG)\"",
+   "ente": "Regione Autonoma della Sardegna",
+   "importo": "972.000,00",
+   "scadenza": "2027-02-10T16:00:00",
+   "pubblicazione": "2026-12-31T09:20:33",
+   "cpv": "72416000-9 - Fornitori di servizi di applicazioni",
+   "tipo_procedura": "Aperta",
+   "contratto": "Servizi",
+   "link": "https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando=1175473&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE&scadenzaBando=2027-02-10T16:00:00",
+   "categorie": [
+    "Software & ICT"
+   ],
+   "nuovo": true
+  }
+ ]
 }
